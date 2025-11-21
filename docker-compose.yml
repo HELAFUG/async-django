@@ -1,0 +1,6 @@
+services:
+  maildev:
+    image: maildev/maildev
+    ports:
+      - "8080:8080"
+      - "1025:1025"
