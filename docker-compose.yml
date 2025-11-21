@@ -4,3 +4,19 @@ services:
     ports:
       - "8080:8080"
       - "1025:1025"
+
+  db:
+    image: postgres
+    restart: always
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: qwerty
+      POSTGRES_DB: users
+    ports:
+      - "5434:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql
+
+
+volumes:
+  pgdata:
